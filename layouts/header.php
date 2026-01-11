@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es-EC">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>William Cortez</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <?php $current = $_GET['page'] ?? 'inicio'; ?>
+            <a href="index.php?page=inicio" class="<?= $current === 'inicio' ? 'active' : '' ?>">Inicio</a>
+            <a href="index.php?page=calculadora" class="<?= $current === 'calculadora' ? 'active' : '' ?>">Calculadora</a>
+        </nav>
+    </header>
